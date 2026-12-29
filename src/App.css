@@ -1,0 +1,24 @@
+.custom-navbar {
+  background-color: yellow;
+  padding: 10px 20px;
+}
+
+.custom-navbar .nav-link {
+  color: black;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #333;
+}
+
+.custom-navbar .nav-link.active {
+  font-weight: bold;
+  border-bottom: 2px solid black;
+}
+
+.custom-navbar .nav-link.disabled {
+  color: #777;
+  pointer-events: none;
+}
